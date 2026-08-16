@@ -1,0 +1,16 @@
+node_modules
+dist
+.next
+.turbo
+.env
+*.log
+.DS_Store
+coverage
+backend/uploads
+data/index
+frontend/.next
+frontend/out
+*.tsbuildinfo
+.idea
+.vscode
+apps

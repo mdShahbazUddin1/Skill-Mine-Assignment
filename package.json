@@ -1,0 +1,28 @@
+{
+  "name": "deepdesk",
+  "private": true,
+  "version": "0.1.0",
+  "description": "DeepDesk – Agentic Research Assistant with Multi-Source RAG",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c cyan,magenta \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "dev:backend": "npm run dev -w backend",
+    "dev:frontend": "npm run dev -w frontend",
+    "build": "npm run build -w backend && npm run build -w frontend",
+    "eval": "npm run eval -w backend",
+    "eval:offline": "npm run eval:offline -w backend",
+    "test": "npm run test -w backend",
+    "infra": "docker compose up -d qdrant redis",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

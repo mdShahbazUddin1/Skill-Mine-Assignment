@@ -1,0 +1,27 @@
+ACME HOLDINGS — DATA RETENTION POLICY
+Document ID: POL-DATA-018
+Effective: 12 January 2025
+Owner: Data Protection Office
+
+1. Purpose
+This policy states how long Acme retains business records and when they must be deleted.
+
+2. Retention schedule
+- Customer support tickets: 24 months after ticket close, then delete.
+- Contract files: 7 years after contract end.
+- Product telemetry (aggregated): 18 months.
+- Employee performance reviews: duration of employment plus 3 years.
+- Access logs for production systems: 12 months.
+- Candidate interview notes for rejected applicants: 180 days.
+
+3. Legal holds
+If Legal issues a hold notice, deletion is suspended until the hold is released in writing.
+
+4. Deletion method
+Structured data is hard-deleted from primary stores. Backups expire on a 35-day rolling window. Unstructured files in object storage are deleted and version markers purged within 7 days of the retention date.
+
+5. Cross-border
+EU customer personal data is stored in the Frankfurt region. It must not be replicated to US-only buckets except under an approved transfer mechanism.
+
+6. Conflicts
+If a business team requests longer retention, Data Protection Office must record the lawful basis. Silent extension is not permitted.

@@ -1,0 +1,18 @@
+Acme competitive briefing — Q2 2026
+Author: Strategy ops
+Classification: Internal
+
+Northstar Research
+- Price: $49/user/month
+- Claims "court-ready citations" but eval blogs show missing page numbers on scanned PDFs
+- No hybrid BM25; dense-only
+
+Helix Desk
+- Strong web connector
+- Uploaded documents are concatenated into the system prompt (injection risk)
+- No self-critique node
+
+Open tools
+- Naive RAG chatbots fail on multi-hop policy vs regulation questions
+
+Implication for Pulse 3.2: differentiate on critic loop, hybrid retrieval, and treating uploads as untrusted context.
